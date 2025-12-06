@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>Events — DIU CIS Club | Daffodil International University</title>
+	<meta name="description" content="View upcoming events, workshops, and hackathons organized by DIU CIS Club">
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="logo" href="index.html">
+				<img src="clubLogo1.jpg" alt="DIU CIS Club Logo">
+			</a>
+			<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+				<span class="hamburger" aria-hidden="true"></span>
+			</button>
+			<nav aria-label="Main navigation">
+				<ul class="nav">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="events.html">Events</a></li>
+					<li><a href="members.html">Members</a></li>
+					<li><a href="resources.html">Resources</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main-content" class="container">
+		<h1>Upcoming Events</h1>
+		<p>Join us for exciting workshops, hackathons, talks, and networking events. Filter by category or search for specific events.</p>
+
+		<section class="events-controls">
+			<div style="flex: 1; min-width: 200px;">
+				<label for="eventSearch">Search events</label>
+				<input id="eventSearch" type="search" placeholder="Search by title or description">
+			</div>
+			<div style="flex: 1; min-width: 200px;">
+				<label for="eventCategory">Filter by category</label>
+				<select id="eventCategory">
+					<option value="all">All Categories</option>
+					<option value="workshop">Workshop</option>
+					<option value="hackathon">Hackathon</option>
+					<option value="talk">Talk</option>
+				</select>
+			</div>
+		</section>
+
+		<section id="eventsList" class="grid-2">
+			<article class="event" data-category="workshop">
+				<img src="events/funwithcode.jpg" alt="Fun With Code Event" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+				<h2>Fun With Code</h2>
+				<p class="meta">Category: Workshop</p>
+				<p>Join us for an exciting coding session where learning meets fun! Participate in interactive coding challenges and improve your programming skills.</p>
+			</article>
+
+			<article class="event" data-category="talk">
+				<img src="events/himutshobb.jpg" alt="Himutshob Event" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+				<h2>Heem Utshob</h2>
+				<p class="meta">Category: Talk</p>
+				<p>Experience our cultural event featuring traditional performances, food, and cultural activities. A celebration of our heritage and community.</p>
+			</article>
+
+			<article class="event" data-category="workshop">
+				<img src="events/project.webp" alt="Project Event" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+				<h2>Project Showcase</h2>
+				<p class="meta">Category: Workshop</p>
+				<p>Showcase your projects and learn from others. Get feedback, collaborate, and build amazing projects together with fellow club members.</p>
+			</article>
+
+			<article class="event" data-category="talk">
+				<img src="events/sports.jpg" alt="Sports Event" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+				<h2>Sports</h2>
+				<p class="meta">Category: Talk</p>
+				<p>Participate in our sports events and competitions. Stay active, compete with fellow club members, and enjoy various sports activities.</p>
+			</article>
+
+			<article class="event" data-category="talk">
+				<img src="events/techtalk.jpg" alt="Tech Talk Event" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+				<h2>Tech Talk</h2>
+				<p class="meta">Category: Talk</p>
+				<p>Listen to industry experts and learn about the latest trends in technology. Engage in discussions and expand your knowledge.</p>
+			</article>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; 2025 DIU CIS Club — Daffodil International University | <a href="contact.html">Contact Us</a></p>
+		</div>
+	</footer>
+
+	<button id="scrollTop" class="scroll-top" aria-label="Scroll to top">↑</button>
+
+	<script src="app.js" defer></script>
+</body>
+</html>
+

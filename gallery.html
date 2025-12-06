@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>Gallery — DIU CIS Club | Daffodil International University</title>
+	<meta name="description" content="Browse photos from DIU CIS Club events, workshops, hackathons, and community gatherings">
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="logo" href="index.html">
+				<img src="clubLogo1.jpg" alt="DIU CIS Club Logo">
+			</a>
+			<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+				<span class="hamburger" aria-hidden="true"></span>
+			</button>
+			<nav aria-label="Main navigation">
+				<ul class="nav">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="events.html">Events</a></li>
+					<li><a href="members.html">Members</a></li>
+					<li><a href="resources.html">Resources</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main-content" class="container">
+		<h1>Photo Gallery</h1>
+		<p>Browse through photos from our events, workshops, hackathons, and community gatherings. Click on any image to view it in full size.</p>
+		
+		<section class="gallery-section">
+			<h2>Ai Fest</h2>
+			<div class="gallery">
+				<button class="gallery-item" data-src="eventphotos/Aifest/aifest1.jpg" aria-label="View Aifest photo 1">
+					<img src="eventphotos/Aifest/aifest1.jpg" alt="Aifest event photo 1">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/Aifest/aifest2.jpg" aria-label="View Aifest photo 2">
+					<img src="eventphotos/Aifest/aifest2.jpg" alt="Aifest event photo 2">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/Aifest/aifest3.jpg" aria-label="View Aifest photo 3">
+					<img src="eventphotos/Aifest/aifest3.jpg" alt="Aifest event photo 3">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/Aifest/aifest1.jpg" aria-label="View Aifest photo 1">
+					<img src="eventphotos/Aifest/aifest1.jpg" alt="Aifest event photo 1">
+				</button>
+			</div>
+		</section>
+
+		<section class="gallery-section">
+			<h2>Heem Utshob</h2>
+			<div class="gallery">
+				<button class="gallery-item" data-src="eventphotos/himutshob/himutshob1.jpg" aria-label="View Himutshob photo 1">
+					<img src="eventphotos/himutshob/himutshob1.jpg" alt="Himutshob event photo 1">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/himutshob/himutshob2.jpg" aria-label="View Himutshob photo 2">
+					<img src="eventphotos/himutshob/himutshob2.jpg" alt="Himutshob event photo 2">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/himutshob/himutshob3.jpg" aria-label="View Himutshob photo 3">
+					<img src="eventphotos/himutshob/himutshob3.jpg" alt="Himutshob event photo 3">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/himutshob/himutshob1.jpg" aria-label="View Himutshob photo 1">
+					<img src="eventphotos/himutshob/himutshob1.jpg" alt="Himutshob event photo 1">
+				</button>
+			</div>
+		</section>
+
+		<section class="gallery-section">
+			<h2>Sports</h2>
+			<div class="gallery">
+				<button class="gallery-item" data-src="eventphotos/sports/sports1.jpg" aria-label="View Sports photo 1">
+					<img src="eventphotos/sports/sports1.jpg" alt="Sports event photo 1">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/sports/sports2.jpg" aria-label="View Sports photo 2">
+					<img src="eventphotos/sports/sports2.jpg" alt="Sports event photo 2">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/sports/sports3.jpg" aria-label="View Sports photo 3">
+					<img src="eventphotos/sports/sports3.jpg" alt="Sports event photo 3">
+				</button>
+				<button class="gallery-item" data-src="eventphotos/sports/sports1.jpg" aria-label="View Sports photo 1">
+					<img src="eventphotos/sports/sports1.jpg" alt="Sports event photo 1">
+				</button>
+
+			</div>
+		</section>
+
+		<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+			<button id="lbClose" class="lb-close" aria-label="Close lightbox">×</button>
+			<img id="lbImage" alt="Enlarged gallery image">
+		</div>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; 2025 DIU CIS Club — Daffodil International University | <a href="contact.html">Contact Us</a></p>
+		</div>
+	</footer>
+
+	<button id="scrollTop" class="scroll-top" aria-label="Scroll to top">↑</button>
+
+	<script src="app.js" defer></script>
+</body>
+</html>
+

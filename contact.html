@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>Contact — DIU CIS Club | Daffodil International University</title>
+	<meta name="description" content="Get in touch with DIU CIS Club - Contact information and message form">
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="logo" href="index.html">
+				<img src="clubLogo1.jpg" alt="DIU CIS Club Logo">
+			</a>
+			<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+				<span class="hamburger" aria-hidden="true"></span>
+			</button>
+			<nav aria-label="Main navigation">
+				<ul class="nav">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="events.html">Events</a></li>
+					<li><a href="members.html">Members</a></li>
+					<li><a href="resources.html">Resources</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main-content" class="container">
+		<h1>Contact Us</h1>
+		
+		<section>
+			<h2>Get in Touch</h2>
+			<div class="grid-2" style="margin-top: 1.5rem;">
+				<div class="card">
+					<h3>📧 Email</h3>
+					<p><a href="mailto:cisclub@diu.edu">cisclub@diu.edu</a></p>
+					<p style="margin-top: 0.5rem; font-size: 0.9rem;">We typically respond within 24-48 hours.</p>
+				</div>
+				<div class="card">
+					<h3>📍 Location</h3>
+					<p>Daffodil International University<br>CIS Department, Building A<br>Room 305</p>
+				</div>
+				<div class="card">
+					<h3>📱 Social Media</h3>
+					<p>
+						<a href="#" target="_blank" rel="noopener noreferrer">Facebook</a> • 
+						<a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a> • 
+						<a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+					</p>
+				</div>
+				<div class="card">
+					<h3>⏰ Office Hours</h3>
+					<p>Monday - Friday: 10:00 AM - 4:00 PM<br>Saturday: 10:00 AM - 2:00 PM<br>Sunday: Closed</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2>Send Us a Message</h2>
+			<p>Have a question, suggestion, or want to collaborate? Fill out the form below and we'll get back to you as soon as possible.</p>
+			<form id="contactForm" novalidate>
+				<label for="c_name">Your Name *</label>
+				<input id="c_name" name="name" type="text" required aria-required="true" aria-describedby="c_name-error">
+
+				<label for="c_email">Email Address *</label>
+				<input id="c_email" name="email" type="email" required aria-required="true" aria-describedby="c_email-error">
+
+				<label for="c_subject">Subject</label>
+				<input id="c_subject" name="subject" type="text" placeholder="e.g., Question about membership, Event inquiry">
+
+				<label for="c_message">Message *</label>
+				<textarea id="c_message" name="message" rows="6" required aria-required="true" placeholder="Type your message here..." aria-describedby="c_message-error"></textarea>
+				<small id="c_message-error" style="display: block; margin-top: 0.25rem; color: var(--text-light);">Minimum 10 characters required</small>
+
+				<div class="form-actions">
+					<button type="submit" class="btn">Send Message</button>
+					<button type="reset" class="btn outline">Reset Form</button>
+				</div>
+				<div id="contactFormMsg" role="status" aria-live="polite" class="form-message"></div>
+			</form>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; 2025 DIU CIS Club — Daffodil International University | <a href="contact.html">Contact Us</a></p>
+		</div>
+	</footer>
+
+	<button id="scrollTop" class="scroll-top" aria-label="Scroll to top">↑</button>
+
+	<script src="app.js" defer></script>
+</body>
+</html>
+

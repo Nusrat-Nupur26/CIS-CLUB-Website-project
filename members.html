@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>Join — DIU CIS Club | Daffodil International University</title>
+	<meta name="description" content="Join DIU CIS Club and enjoy membership benefits including workshops, mentorship, and networking opportunities">
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="logo" href="index.html">
+				<img src="clubLogo1.jpg" alt="DIU CIS Club Logo">
+			</a>
+			<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+				<span class="hamburger" aria-hidden="true"></span>
+			</button>
+			<nav aria-label="Main navigation">
+				<ul class="nav">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="events.html">Events</a></li>
+					<li><a href="members.html">Members</a></li>
+					<li><a href="resources.html">Resources</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main-content" class="container">
+		<h1>Join the DIU CIS Club</h1>
+		
+		<section>
+			<h2>Membership Benefits</h2>
+			<p>Join the DIU CIS Club and unlock a world of opportunities for personal and professional growth:</p>
+			<div class="grid-2" style="margin-top: 1.5rem;">
+				<div class="card">
+					<h3>🎓 Learning Resources</h3>
+					<p>Access to exclusive workshops, coding materials, tutorials, and past project archives. Stay updated with the latest technologies and best practices.</p>
+				</div>
+				<div class="card">
+					<h3>🤝 Mentorship & Networking</h3>
+					<p>Connect with experienced mentors, industry professionals, and fellow students. Build your professional network and get guidance on your career path.</p>
+				</div>
+				<div class="card">
+					<h3>🎯 Priority Access</h3>
+					<p>Get priority registration for hackathons, workshops, and special events. Early access to limited-seating sessions and exclusive opportunities.</p>
+				</div>
+				<div class="card">
+					<h3>💼 Career Development</h3>
+					<p>Participate in career workshops, resume reviews, interview preparation sessions, and job placement assistance. Connect with potential employers.</p>
+				</div>
+				<div class="card">
+					<h3>🏆 Project Showcase</h3>
+					<p>Showcase your projects to the community, get feedback, and collaborate on team projects. Build your portfolio with real-world experience.</p>
+				</div>
+				<div class="card">
+					<h3>🌐 Community Support</h3>
+					<p>Join a supportive community of like-minded individuals. Get help with coursework, projects, and technical challenges from peers and mentors.</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2>Membership Application Form</h2>
+			<p>Fill out the form below to join our community. All fields marked with * are required.</p>
+			<form id="joinForm" novalidate>
+				<label for="name">Full Name *</label>
+				<input id="name" name="name" type="text" required aria-required="true" aria-describedby="name-error">
+
+				<label for="email">Email Address *</label>
+				<input id="email" name="email" type="email" required aria-required="true" aria-describedby="email-error">
+
+				<label for="birth">Date of Birth</label>
+				<input id="birth" name="birth" type="date" aria-describedby="birth-help">
+				<small id="birth-help" style="display: block; margin-top: 0.25rem; color: var(--text-light);">Optional - Used for age verification for certain events</small>
+
+				<label for="gradYear">Expected Graduation Year</label>
+				<input id="gradYear" name="gradYear" type="number" min="2024" max="2035" placeholder="e.g., 2026" aria-describedby="gradYear-help">
+				<small id="gradYear-help" style="display: block; margin-top: 0.25rem; color: var(--text-light);">Enter a year between 2024 and 2035</small>
+
+				<label for="role">Your Role *</label>
+				<select id="role" name="role" required aria-required="true">
+					<option value="">Select your role</option>
+					<option value="student">Student</option>
+					<option value="alumni">Alumni</option>
+					<option value="mentor">Mentor</option>
+					<option value="faculty">Faculty</option>
+				</select>
+
+				<fieldset>
+					<legend>Areas of Interest (Select all that apply)</legend>
+					<label><input type="checkbox" name="interest" value="web"> Web Development</label>
+					<label><input type="checkbox" name="interest" value="ai"> Artificial Intelligence / Machine Learning</label>
+					<label><input type="checkbox" name="interest" value="mobile"> Mobile App Development</label>
+					<label><input type="checkbox" name="interest" value="cloud"> Cloud Computing</label>
+					<label><input type="checkbox" name="interest" value="cyber"> Cybersecurity</label>
+					<label><input type="checkbox" name="interest" value="data"> Data Science</label>
+				</fieldset>
+
+				<fieldset>
+					<legend>Membership Type *</legend>
+					<label><input type="radio" name="mtype" value="regular" checked required> Regular Member (Free)</label>
+					<label><input type="radio" name="mtype" value="premium" required> Premium Member (Includes additional benefits)</label>
+				</fieldset>
+
+				<label for="notes">Why do you want to join? (Optional)</label>
+				<textarea id="notes" name="notes" rows="4" placeholder="Tell us about your interests and what you hope to gain from joining the club..."></textarea>
+
+				<div class="form-actions">
+					<button type="submit" class="btn">Submit Application</button>
+					<button type="reset" class="btn outline">Reset Form</button>
+				</div>
+				<div id="joinFormMsg" role="status" aria-live="polite" class="form-message"></div>
+			</form>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; 2025 DIU CIS Club — Daffodil International University | <a href="contact.html">Contact Us</a></p>
+		</div>
+	</footer>
+
+	<button id="scrollTop" class="scroll-top" aria-label="Scroll to top">↑</button>
+
+	<script src="app.js" defer></script>
+</body>
+</html>
+
